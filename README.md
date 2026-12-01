@@ -23,7 +23,7 @@ Reach me at [3067217117@qq.com](mailto:3067217117@qq.com).
 - **[`HKUDS/LightRAG`](https://github.com/HKUDS/LightRAG)** — Graph-enhanced RAG framework (EMNLP 2025)
   - [`#4531`](https://github.com/HKUDS/LightRAG/pull/4531) Validate and normalize `kg_chunk_pick_method` at init and fall back from `VECTOR` to `WEIGHT` when vector prerequisites are unavailable
 - **[`badrisnarayanan/antigravity-claude-proxy`](https://github.com/badrisnarayanan/antigravity-claude-proxy)** — Claude / Gemini API proxy for coding agents
-  - [`#428`](https://github.com/badrisnarayanan/antigravity-claude-proxy/pull/428) Remove the `[ignore]` system-prompt wrapper by default in request builder to resolve opaque upstream `429` rejections
+  - [`#428`](https://github.com/badrisnarayanan/antigravity-claude-proxy/pull/428) Remove the `[ignore]` system-prompt wrapper by default in request builder to resolve opaque upstream `429` rejections (shipped in `v3.2.1`)
 
 ---
 
