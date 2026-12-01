@@ -8,6 +8,8 @@ Hi, I'm **Shangyi Li** — a Computer Science undergraduate at **Shandong Univer
 
 I build **coding agent runtimes**, **developer tooling**, **multimodal RAG systems**, and **edge-cloud applications**. I prefer first-principles engineering: small abstractions, explicit contracts, and verifiable systems.
 
+Reach me at [3067217117@qq.com](mailto:3067217117@qq.com).
+
 ---
 
 ### Open Source
